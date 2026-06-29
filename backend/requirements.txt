@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+psycopg2-binary
+pandas
+python-multipart
+pydantic
+pydantic-settings
+python-jose[cryptography]
+bcrypt

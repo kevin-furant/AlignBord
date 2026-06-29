@@ -1,0 +1,14 @@
+INFO:     Will watch for changes in these directories: ['/mnt/d/Project/local_repo/scaq/AlignBord/backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [1253984] using WatchFiles
+[server] 前端静态文件已加载: /mnt/d/Project/local_repo/scaq/AlignBord/frontend/dist
+[server] 前端静态文件已加载: /mnt/d/Project/local_repo/scaq/AlignBord/frontend/dist
+INFO:     Started server process [1254051]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+[server] 前端静态文件已加载: /mnt/d/Project/local_repo/scaq/AlignBord/frontend/dist
+[server] 前端静态文件已加载: /mnt/d/Project/local_repo/scaq/AlignBord/frontend/dist
+[init] 检查数据库连接...
+[init] ✅ 所有表已就绪
+INFO:     127.0.0.1:51244 - "POST /api/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40170 - "POST /api/login HTTP/1.1" 200 OK
